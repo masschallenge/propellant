@@ -88,7 +88,8 @@
       "family": "supporting",
       "role": "Text and accents on dark backgrounds only: Navy, Black and Deep Teal.",
       "cmyk": [100, 11, 0, 9],
-      "printSubstitute": "#00CFE8"
+      "printSubstitute": "#00CFE8",
+      "printToken": "--mc-cyan-print"
     },
     {
       "id": "ocean",
@@ -118,7 +119,8 @@
       "family": "accent",
       "role": "Small accents with dark text on them, never white.",
       "cmyk": [0, 47, 73, 4],
-      "printSubstitute": "#F58242"
+      "printSubstitute": "#F58242",
+      "printToken": "--mc-orange-print"
     },
     {
       "id": "raspberry",
@@ -128,7 +130,8 @@
       "family": "accent",
       "role": "Shapes and rules on dark backgrounds.",
       "cmyk": [0, 73, 41, 15],
-      "printSubstitute": "#D83B80"
+      "printSubstitute": "#D83B80",
+      "printToken": "--mc-raspberry-print"
     },
     {
       "id": "lime",
@@ -138,7 +141,8 @@
       "family": "accent",
       "role": "Accents on dark backgrounds.",
       "cmyk": [32, 0, 74, 17],
-      "printSubstitute": "#91D438"
+      "printSubstitute": "#91D438",
+      "printToken": "--mc-lime-print"
     }
   ],
   "supportingColors": [

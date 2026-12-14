@@ -60,6 +60,7 @@ describe('the color files', () => {
     expect(text).toContain('Print  #00CFE8');
     expect(text).toContain('Token  var(--mc-blue)');
     expect(text).toContain('Token  var(--mc-yellow)');
+    expect(text).toContain('Print token  var(--mc-cyan-print)');
     expect(text).toContain('SUPPORTING NEUTRALS AND TINT');
   });
 
@@ -74,10 +75,14 @@ describe('the color files', () => {
       rgb: '14, 171, 188',
       cmyk: '93, 9, 0, 26',
       printSubstitute: null,
+      printToken: null,
       token: '--mc-blue',
       role: colors.brandColors[0].role,
     });
     expect(parsed.brandColors.find((color) => color.name === 'Ocean').cmyk).toBeNull();
+    expect(parsed.brandColors.find((color) => color.name === 'Cyan').printToken).toBe(
+      '--mc-cyan-print',
+    );
     expect(parsed.logoColors[1].cmyk).toBe('93, 9, 0, 26');
   });
 

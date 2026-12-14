@@ -45,6 +45,18 @@ describe('one source for the colors', () => {
         expect(colorTokens[color.token as string]?.toUpperCase(), color.name).toBe(color.hex);
       });
   });
+
+  it('names a print token for every print substitute, matching its value', () => {
+    const colorTokens = parseTokenSheet(
+      readFileSync('node_modules/@masschallenge/propellant-web/tokens/color.css', 'utf8'),
+    ).base;
+    BRAND_COLORS.filter((color) => color.printSubstitute).forEach((color) => {
+      expect(color.printToken, color.name).toBeTruthy();
+      expect(colorTokens[color.printToken as string]?.toUpperCase(), color.name).toBe(
+        color.printSubstitute,
+      );
+    });
+  });
 });
 
 describe('the brand guide palette', () => {
