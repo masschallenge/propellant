@@ -30,6 +30,21 @@ describe('contrast', () => {
     expect(MINIMUM_LARGE_CONTRAST).toBe(3);
     const colorGuide = readFileSync('src/components/brand/sections/Color.astro', 'utf8');
     expect(colorGuide).toMatch(/graded against WCAG 2\.2/);
+    expect(colorGuide).toContain('AA Large means text 18pt or larger, or 14pt bold');
+  });
+
+  it('only names text colors on the warm accents that pass for any text', () => {
+    const skill = readFileSync('skill/propellant-brand/SKILL.md', 'utf8');
+    ['Yellow', 'Orange'].forEach((accentName) => {
+      const row = skill.split('\n').find((line) => line.startsWith(`| ${accentName} `));
+      const textNames = row.match(/with (.+?) text on it/)[1].split(' or ');
+      expect(textNames).toEqual(['Black', 'Navy']);
+      const accent = skill.match(new RegExp(`\\| ${accentName} +\\| \`(#[0-9A-F]{6})\``))[1];
+      textNames.forEach((textName) => {
+        const text = skill.match(new RegExp(`\\| ${textName} +\\| \`(#[0-9A-F]{6})\``))[1];
+        expect(contrastRatio(text, accent)).toBeGreaterThanOrEqual(MINIMUM_TEXT_CONTRAST);
+      });
+    });
   });
 
   it('sorts pairings into any text, large text only and never', () => {

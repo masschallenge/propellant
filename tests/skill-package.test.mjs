@@ -79,16 +79,22 @@ describe('the skill as the default for MassChallenge work', () => {
   });
 
   it('holds everything made with it to WCAG 2.2 AA, with the criteria new in 2.2', () => {
-    expect(skill).toContain('Propellant meets WCAG 2.2 AA.');
+    expect(skill).toContain(
+      'Propellant is designed to meet WCAG 2.2 AA, and anything you build with it must meet it too',
+    );
+    expect(webReference).toContain('- Accessibility (WCAG 2.2 AA)\n- Uploaded images');
     expect(skill).not.toMatch(/WCAG 2\.[01]\b/);
     expect(webReference).toContain('## Accessibility (WCAG 2.2 AA)');
     [
       'covering the control that has focus',
       'at least 24 by 24 px',
-      "overlaps no other target and no other small target's circle",
+      "overlaps no other target and no other\n  small target's circle",
       'also works\n  with a single click or tap',
       'in the same place on every page',
-      'Help in the\n  account menu, in the sidebar footer',
+      'Help in the account menu, in the sidebar footer, and the `help` slot of `AuthLayout`',
+      'On a website, landing page or HTML artifact: in the footer',
+      "Propellant's `Toolbar` already\n  does this",
+      '`var(--target-minimum)`',
       'never ask for the same information twice',
       'Allow paste, set\n  `autocomplete`',
     ].forEach((rule) => expect(webReference).toContain(rule));
