@@ -64,8 +64,8 @@ These hold for every output.
 | MC Blue    | `#0EABBC` | The logo and graphic shapes. Never text.                                        |
 | MC Gray    | `#808285` | The logo only                                                                   |
 | Ocean      | `#037AA6` | A gradient stop only: the MC Gradient runs from Navy to Ocean at any angle      |
-| Yellow     | `#FFC801` | Warm accent: tags, rules, stats, with dark text on it                           |
-| Orange     | `#FF6B35` | Warm accent, with dark text on it, never white                                  |
+| Yellow     | `#FFC801` | Warm accent: tags, rules, stats, with Black or Navy text on it                  |
+| Orange     | `#FF6B35` | Warm accent, with Black or Navy text on it, never white                         |
 | Raspberry  | `#D14170` | Warm accent: shapes and rules on dark only                                      |
 | Lime       | `#C6F135` | Warm accent: accents on dark                                                    |
 | Gray 100   | `#DBE1E3` | Dividers, rules and table lines                                                 |
@@ -146,7 +146,7 @@ essentials:
 
 ### Accessibility
 
-Propellant meets WCAG 2.2 AA. For everything you make:
+Propellant is designed to meet WCAG 2.2 AA, and anything you build with it must meet it too:
 
 - Text contrast at least 4.5:1, control edges at least 3:1. The color pairings above pass when used
   as described.
