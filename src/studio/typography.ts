@@ -3,13 +3,7 @@ import type { PostFormat } from './formats';
 export type TextRoleId = 'headline' | 'body' | 'bold';
 
 export type SizeStepId =
-  | 'display'
-  | 'heading-1'
-  | 'heading-2'
-  | 'heading-3'
-  | 'lead'
-  | 'body'
-  | 'small';
+  'display' | 'heading-1' | 'heading-2' | 'heading-3' | 'lead' | 'body' | 'small';
 
 export interface SizeStep {
   id: SizeStepId;

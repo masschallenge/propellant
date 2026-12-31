@@ -5,6 +5,7 @@ import { defineConfig } from 'astro/config';
 
 export default defineConfig({
   site: 'https://propellant.masschallenge.org',
+  scopedStyleStrategy: 'where',
   vite: {
     plugins: [tailwindcss()],
     optimizeDeps: { include: ['react', 'react-dom', 'react-dom/client'] },
