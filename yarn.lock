@@ -699,9 +699,9 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@masschallenge/propellant-web@https://codeload.github.com/masschallenge/propellant-web/tar.gz/f8e9eb9d3255107dbd5e12628886116545d88a40":
-  version "1.1.1"
-  resolved "https://codeload.github.com/masschallenge/propellant-web/tar.gz/f8e9eb9d3255107dbd5e12628886116545d88a40#484a06a2ad329c8ef962afaa850c6a7577af907c"
+"@masschallenge/propellant-web@github:masschallenge/propellant-web#v2.23.0":
+  version "2.23.0"
+  resolved "https://codeload.github.com/masschallenge/propellant-web/tar.gz/ddee742eca22b50855fb70cefdb1ddafd94e5ffd"
 
 "@napi-rs/wasm-runtime@^1.2.2", "@napi-rs/wasm-runtime@^1.2.3", "@napi-rs/wasm-runtime@^1.2.7":
   version "1.2.7"
