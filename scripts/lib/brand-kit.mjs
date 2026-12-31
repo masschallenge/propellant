@@ -31,6 +31,7 @@ const paletteEntry = (color) => ({
   rgb: hexToRgbText(color.hex),
   cmyk: cmykText(color.cmyk),
   printSubstitute: color.printSubstitute ?? null,
+  printToken: color.printToken ?? null,
   token: color.token ?? null,
   role: color.role,
 });
@@ -59,6 +60,7 @@ const colorLines = (color, detail) => [
   `  RGB    ${hexToRgbText(color.hex)}`,
   ...(color.cmyk ? [`  CMYK   ${cmykText(color.cmyk)} (approximate)`] : []),
   ...(color.printSubstitute ? [`  Print  ${color.printSubstitute}`] : []),
+  ...(color.printToken ? [`  Print token  var(${color.printToken})`] : []),
   ...(color.token ? [`  Token  var(${color.token})`] : []),
   `  ${detail}`,
   '',

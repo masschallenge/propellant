@@ -13,6 +13,7 @@ export interface BrandColor {
   role: string;
   cmyk: Cmyk | null;
   printSubstitute: string | null;
+  printToken?: string;
 }
 
 export type SupportingColor = BrandColor;

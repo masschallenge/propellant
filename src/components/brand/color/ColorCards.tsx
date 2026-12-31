@@ -79,6 +79,14 @@ const ColorCard = ({ color, onCopy }: ColorCardProps) => (
         {color.printSubstitute ? (
           <CopyValue label="Print substitute" value={color.printSubstitute} onCopy={onCopy} />
         ) : null}
+        {color.printToken ? (
+          <CopyValue
+            label="Print token"
+            value={color.printToken}
+            copied={`var(${color.printToken})`}
+            onCopy={onCopy}
+          />
+        ) : null}
         {color.token ? (
           <CopyValue
             label="Token"
